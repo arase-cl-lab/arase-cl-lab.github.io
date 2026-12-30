@@ -70,16 +70,20 @@ lng_pair: id_about
 - **田中 昂平**, B4
 - **外山 みちる**, B3
 
-### 交換留学生
-- **Yi-Ning Chang**
+
 
 ---
 ### 卒業生・過去の在籍メンバー
+**2026年度**
+- **Yi-Ning Chang (交換留学生)**
+
+
 **2025年度**
 - **Guanlin Li (交換留学生)**
 - **Elias Bergström Persson (交換留学生)**
 - **Hui Huang (交換留学生)**
 - **Eugene Matsumura (交換留学生)**
+
 
 **2024年度**
 - **小笠 雄也 (大阪大学, M2)**

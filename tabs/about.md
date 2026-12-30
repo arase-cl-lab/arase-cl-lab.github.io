@@ -71,16 +71,20 @@ lng_pair: id_about
 - **Kohei Tanaka**, B4
 - **Michiru Toyama**, B3
 
-### Exchange Student
-- **Yi-Ning Chang**
+
 
 ---
 ### Graduates and Former Members
+**2026年度**
+- **Yi-Ning Chang (Exchange Student)**
+
+
 **2025年度**
 - **Guanlin Li (Exchange Student)**
 - **Elias Bergström Persson (Exchange Student)**
 - **Hui Huang (Exchange Student)**
 - **Eugene Matsumura (Exchange Student)**
+
 
 **2024年度**
 - **Yuya Ogasa (Osaka University, M2)**
